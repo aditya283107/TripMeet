@@ -1,0 +1,38 @@
+export const events = [
+  {
+    id: 1,
+    title: "Goa Carnival",
+    location: "Goa",
+    date: "February",
+    type: "Festival",
+    price: 2000,
+    description: "Colorful parade, music, and dance festival in Goa.",
+  },
+  {
+    id: 2,
+    title: "Pushkar Camel Fair",
+    location: "Rajasthan",
+    date: "November",
+    type: "Festival",
+    price: 1500,
+    description: "World-famous camel fair with cultural events.",
+  },
+  {
+    id: 3,
+    title: "Sunburn Music Festival",
+    location: "Goa",
+    date: "December",
+    type: "Event",
+    price: 5000,
+    description: "Asia’s biggest electronic music festival.",
+  },
+  {
+    id: 4,
+    title: "Durga Puja",
+    location: "Kolkata",
+    date: "October",
+    type: "Festival",
+    price: 0,
+    description: "Grand cultural and religious celebration.",
+  },
+];
